@@ -2,7 +2,7 @@ arky_wl_fnc_preWoundSnapshot = compileScript ["\arky_wound_limiter\functions\fnc
 arky_wl_fnc_limitUnitWounds = compileScript ["\arky_wound_limiter\functions\fnc_limitUnitWounds.sqf"];
 arky_wl_fnc_refreshDamageTypes = compileScript ["\arky_wound_limiter\functions\fnc_refreshDamageTypes.sqf"];
 
-private _generalCategory = ["Arky Wound Limiter", "General"];
+private _generalCategory = "Arky Wound Limiter";
 
 [
     "arky_wl_enabled",
@@ -34,10 +34,10 @@ private _generalCategory = ["Arky Wound Limiter", "General"];
 ] call CBA_fnc_addSetting;
 
 private _partSections = [
-    ["head", "Head Caps (-1 = Unlimited, 0 = None)", "the Head"],
-    ["torso", "Torso Caps (-1 = Unlimited, 0 = None)", "the Torso"],
-    ["arms", "Arm Caps (-1 = Unlimited, 0 = None)", "each Arm"],
-    ["legs", "Leg Caps (-1 = Unlimited, 0 = None)", "each Leg"]
+    ["head", "1. Head Caps (-1 = Unlimited, 0 = None)", "the Head"],
+    ["torso", "2. Torso Caps (-1 = Unlimited, 0 = None)", "the Torso"],
+    ["arms", "3. Arm Caps (-1 = Unlimited, 0 = None)", "each Arm"],
+    ["legs", "4. Leg Caps (-1 = Unlimited, 0 = None)", "each Leg"]
 ];
 private _prettyNames = createHashMapFromArray [
     ["Abrasion", "Abrasion"],
